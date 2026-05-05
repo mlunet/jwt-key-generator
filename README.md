@@ -17,7 +17,8 @@ Java utility to generate cryptographically secure secret keys for **HS256** algo
 
 1. **Clone the repository**:
     ```bash
-    git clone [https://github.com/mlunet/jwt-key-generator.git](https://github.com/mlunet/jwt-key-generator.git)
+   git clone https://github.com/mlunet/jwt-key-generator.git JwtKeyGenerator
+   cd JwtKeyGenerator
     ```
 2. **Run the Main class**:
 The program will output a secure string:
